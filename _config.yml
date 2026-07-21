@@ -1,0 +1,8 @@
+title: Rock Paper Scissors
+description: Support & privacy for the Rock Paper Scissors iOS app
+# GitHub Pages serves this from the repo root. No stock theme — a custom
+# minimal layout lives in _layouts/default.html so the pages don't look like a
+# bare README.
+plugins: []
+exclude:
+  - README.md
